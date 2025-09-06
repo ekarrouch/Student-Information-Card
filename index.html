@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+    <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Student Information Card</h1>
+            <p>Using var to declare variables and console.log for output</p>
+        </div>
+        
+        <div class="card">
+            <img src="images/personal.jfif">
+            
+            <div class="student-info">
+                <div class="info-item">
+                    <span class="label">Student Name:</span>
+                    <span class="value" id="studentName">Ali</span>
+                </div>
+                
+                <div class="info-item">
+                    <span class="label">Age:</span>
+                    <span class="value" id="studentAge">20 years old</span>
+                </div>
+                
+                <div class="info-item">
+                    <span class="label">Grade:</span>
+                    <span class="value" id="studentGrade">12</span>
+                </div>
+            </div>
+            
+            <div class="console-section">
+                <div class="console-header">
+                    <span class="console-title">JavaScript Console Output</span>
+                    <span>console.log</span>
+                </div>
+                <div class="console-content">
+                    <span class="code">"The student Ali is 20 years old and in grade 12."</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+
+    <script>
+        // Using var to declare variables (as requested)
+        var studentName = "Ali";
+        var studentAge = 20;
+        var studentGrade = 12;
+        
+        // Output to console
+        console.log("The student " + studentName + " is " + studentAge + " years old and in grade " + studentGrade + ".");
+    </script>
+</body>
+</html>
